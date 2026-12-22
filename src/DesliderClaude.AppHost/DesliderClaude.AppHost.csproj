@@ -11,6 +11,11 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <!-- Patch Aspire's transitive YAML parser until its dependency is updated. -->
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\DesliderClaude.Web\DesliderClaude.Web.csproj" />
     <ProjectReference Include="..\DesliderClaude.MigrationService\DesliderClaude.MigrationService.csproj" />
   </ItemGroup>
